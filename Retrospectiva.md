@@ -5,3 +5,9 @@
 * Benjamin Vilches Rivera, rol: 202173101-6
 
 # Estados de los Alphas:
+
+
+
+# Alphas prioritarios:
+
+# Riesgos identificados:
