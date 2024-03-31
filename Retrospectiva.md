@@ -223,3 +223,9 @@
 # Alphas prioritarios
 
 # Riesgos identificados
+
+* Alta variación de los requerimientos: A lo largo del semestre una variación de los requerimientos podría generar una costos de tiempo mayores debido a la reorganización del esquema que tenemos como grupo, esto generaría un posible atraso dado que cada integrante posee distintas cargas académicas. Como medida de mitigación, intentaremos negociar de tal manera que Juan logre establecer requerimientos claros y consistentes. Así como también de existir algún cambio que haya suficiente plazo para cubrir estos mismos. Dado lo anterior consideramos esto un riesgo bajo.
+* Desconocimiento de la tecnología base del proyecto: Consideramos el desconocimiento de las tecnologías como un riesgo, puesto que al integrarse dos nuevos participantes al equipo implica un trabajo extra por parte de ellos, a pesar de ser un riesgo lo consideramos de impacto bajo, como medida de mitigación se comprometieron a aprenderlo antes de comenzar a desarrollar. Es por esto que lo consideramos un riesgo activo.
+
+
+
