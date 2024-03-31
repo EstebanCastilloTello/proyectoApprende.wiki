@@ -4,7 +4,7 @@
 * Ignacio Salas Fabres, rol: 202173142-3
 * Benjamin Vilches Rivera, rol: 202173101-6
 
-# Estados de los Alphas:
+# Estados de los Alphas
 ## Stakeholders
 
 ### State 1 (Recognized)
