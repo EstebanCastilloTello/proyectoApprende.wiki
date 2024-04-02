@@ -222,10 +222,14 @@
 
 # Alphas prioritarios
 
+Respecto a las dos alphas que consideramos prioritarias son Work y Opportunity, que coinciden con ser las de nivel más bajo. En el alpha de work, es en el que estamos en el nivel 1, donde requerimos reconocer algunos aspectos y clarificar otros, pero nos vemos optimistas. Por otro lado, el alpha de opportunity, no estamos en conocimiento de los HW y interfaces críticas, junto a la integración con el entorno o otras interfaces. Ambas alpha, esperamos avanzarlas y desarrollarlas a medida que el semestre avanza, dado su importancia para saber en qué etapa del proyecto/producto estamos, para así saber que pasos seguir y avanzar en este.
+
 # Riesgos identificados
 
 * Alta variación de los requerimientos: A lo largo del semestre una variación de los requerimientos podría generar una costos de tiempo mayores debido a la reorganización del esquema que tenemos como grupo, esto generaría un posible atraso dado que cada integrante posee distintas cargas académicas. Como medida de mitigación, intentaremos negociar de tal manera que Juan logre establecer requerimientos claros y consistentes. Así como también de existir algún cambio que haya suficiente plazo para cubrir estos mismos. Dado lo anterior consideramos esto un riesgo bajo.
 * Desconocimiento de la tecnología base del proyecto: Consideramos el desconocimiento de las tecnologías como un riesgo, puesto que al integrarse dos nuevos participantes al equipo implica un trabajo extra por parte de ellos, a pesar de ser un riesgo lo consideramos de impacto bajo, como medida de mitigación se comprometieron a aprenderlo antes de comenzar a desarrollar. Es por esto que lo consideramos un riesgo activo.
+* Estimación inadecuada del tiempo de ejecución: Realizar una estimación de tiempo resulta difícil, dado que no sabemos el producto final esperado por “Apprende”, es por esto que como equipo establecimos que cada vez que se publique un nuevo hito, comencemos a desarrollar de manera temprana este. Calificamos esto como un riesgo de impacto medio-alto
+
 
 
 
