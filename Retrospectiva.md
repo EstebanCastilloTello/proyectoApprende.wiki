@@ -222,7 +222,7 @@
 
 # Alphas prioritarios
 
-Respecto a las dos alphas que consideramos prioritarias son Work y Opportunity, que coinciden con ser las de nivel más bajo. En el alpha de work, es en el que estamos en el nivel 1, donde requerimos reconocer algunos aspectos y clarificar otros, pero nos vemos optimistas. Por otro lado, el alpha de opportunity, no estamos en conocimiento de los HW y interfaces críticas, junto a la integración con el entorno o otras interfaces. Ambas alpha, esperamos avanzarlas y desarrollarlas a medida que el semestre avanza, dado su importancia para saber en qué etapa del proyecto/producto estamos, para así saber que pasos seguir y avanzar en este.
+* Respecto a las dos alphas que consideramos prioritarias son Work y Opportunity, que coinciden con ser las de nivel más bajo. En el alpha de work, es en el que estamos en el nivel 1, donde requerimos reconocer algunos aspectos y clarificar otros, pero nos vemos optimistas. Por otro lado, el alpha de opportunity, no estamos en conocimiento de los HW y interfaces críticas, junto a la integración con el entorno o otras interfaces. Ambas alpha, esperamos avanzarlas y desarrollarlas a medida que el semestre avanza, dado su importancia para saber en qué etapa del proyecto/producto estamos, para así saber que pasos seguir y avanzar en este.
 
 # Riesgos identificados
 
