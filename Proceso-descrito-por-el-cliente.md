@@ -1,1 +1,1 @@
-* 
+* El miembro de Apprende debe poder ingresar a un enlace donde se deberá loguear para acceder a su cuenta de la empresa. Allí podrá revisar los distintos formularios, de los talleristas que han respondido al mismo sitio, y observar las propuestas de talleres y los métodos de contacto que hayan ingresado así como también modificar el estado de la vigencia de su contacto. Estos posibles cambios se verán reflejados en la base de datos del sistema.
