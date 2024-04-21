@@ -230,6 +230,7 @@
 * Desconocimiento de la tecnología base del proyecto: Consideramos el desconocimiento de las tecnologías como un riesgo, puesto que al integrarse dos nuevos participantes al equipo implica un trabajo extra por parte de ellos, a pesar de ser un riesgo lo consideramos de impacto bajo, como medida de mitigación se comprometieron a aprenderlo antes de comenzar a desarrollar. Es por esto que lo consideramos un riesgo activo.
 * Estimación inadecuada del tiempo de ejecución: Realizar una estimación de tiempo resulta difícil, dado que no sabemos el producto final esperado por “Apprende”, es por esto que como equipo establecimos que cada vez que se publique un nuevo hito, comencemos a desarrollar de manera temprana este. Calificamos esto como un riesgo de impacto medio-alto.
 
+# Historia de usuario que realizaremos (Hito 2)
 
-
+* Encontramos que para esta segunda parte del proyecto, dentro de lo que el cliente nos solicitó, tener la forma de crear formularios, que son la parte que hace sentido a esta nueva sección, es fundamental para obtener los datos que se requieren de los talleristas y también el poder tener sus estados de contacto, además de que la siguiente HU que identificamos depende directamente de esta.
 
