@@ -1,0 +1,53 @@
+# Evaluación de Arquitectura
+
+Para realizar la evaluación de la arquitectura de nuestra solución utilizando el Método de Análisis de Trade-offs de Arquitectura (ATAM), primero identificamos tres concerns importantes del cliente que impactan atributos de calidad y decisiones de arquitectura de tu solución. Luego, explicaremos cómo estos concerns impactan dichas decisiones.
+
+## Concerns Importantes y su Impacto
+
+### 1. Modificabilidad
+**Concern:**
+La capacidad de modificar el sistema fácilmente para añadir nuevas funcionalidades o ajustar las existentes es crucial. Este concern se deriva de la necesidad de adaptarse a los cambios en los requisitos del cliente y la evolución del sistema a lo largo del tiempo.
+
+**Impacto en las decisiones de arquitectura:**
+- **Diseño de módulos desacoplados:** Utilizar una arquitectura modular que permita la modificación de componentes individuales sin afectar el resto del sistema.
+- **Uso de patrones de diseño:** Implementar patrones como el patrón de diseño de fábrica o el patrón observador para facilitar cambios y extensiones.
+- **Documentación clara y mantenible:** Asegurarse de que el código esté bien documentado para que los desarrolladores puedan entender y modificar el sistema fácilmente.
+
+### 2. Rendimiento
+**Concern:**
+El sistema debe responder de manera eficiente bajo diversas condiciones de carga, garantizando que las consultas y transacciones se realicen en un tiempo razonable.
+
+**Impacto en las decisiones de arquitectura:**
+- **Optimización de consultas y acceso a datos:** Diseñar bases de datos y consultas eficientes para minimizar los tiempos de respuesta.
+- **Escalabilidad horizontal:** Implementar estrategias que permitan escalar el sistema horizontalmente, como el balanceo de carga y la replicación de bases de datos.
+- **Monitoreo y tuning continuo:** Establecer mecanismos de monitoreo del rendimiento y realizar ajustes continuos para mantener un desempeño óptimo.
+
+### 3. Seguridad
+**Concern:**
+Proteger los datos sensibles y garantizar que solo los usuarios autorizados puedan acceder a la información del sistema es fundamental para mantener la confianza de los usuarios.
+
+**Impacto en las decisiones de arquitectura:**
+- **Autenticación y autorización robustas:** Implementar mecanismos de autenticación y autorización fuertes para controlar el acceso al sistema.
+- **Cifrado de datos:** Utilizar cifrado para proteger los datos tanto en tránsito como en reposo.
+- **Auditoría y registro:** Implementar un sistema de auditoría y registro para monitorear el acceso y las acciones realizadas en el sistema, permitiendo la detección y respuesta ante posibles amenazas.
+
+## Explicación Detallada
+
+### Modificabilidad
+Este concern es crítico para mantener la agilidad del equipo de desarrollo, permitiendo responder rápidamente a nuevas necesidades o cambios en los requisitos del cliente. Una arquitectura modular y bien documentada facilita la incorporación de nuevos desarrolladores y la implementación de cambios sin riesgo de introducir errores en otras partes del sistema.
+
+### Rendimiento
+El rendimiento es esencial para garantizar una buena experiencia de usuario. Las decisiones arquitectónicas deben enfocarse en optimizar el acceso a datos y permitir el escalado del sistema para manejar cargas mayores sin degradar la experiencia del usuario. El monitoreo continuo ayuda a identificar y solucionar cuellos de botella antes de que afecten al usuario final.
+
+### Seguridad
+La seguridad es una preocupación primordial, especialmente en aplicaciones que manejan datos sensibles. Implementar autenticación y autorización robustas, junto con cifrado de datos y auditoría, protege contra accesos no autorizados y asegura la integridad y confidencialidad de los datos del cliente.
+
+## HU Relevantes
+
+1. **Historia:** Como miembro de Apprende quiero un formulario en el cual pueda solicitar información a un posible tallerista, para saber su contacto y su propuesta de taller.
+   - **Criterios de aceptación:** Miembro de Apprende puede solicitar información a un tallerista por medio de un formulario. Miembro de Apprende puede revisar la información que le envió el tallerista.
+
+2. **Historia:** Como miembro de Apprende quiero una sección en la cual pueda revisar la información de los talleristas que han enviado sus formularios.
+   - **Criterios de aceptación:** Miembro de Apprende puede leer la información de los formularios enviados por talleristas. Miembro de Apprende puede modificar la información de los formularios y este cambio se realizará en la base de datos.
+
+Estos user stories resaltan la necesidad de una arquitectura que facilite la modificabilidad, permita un rendimiento óptimo al manejar múltiples formularios y garantice la seguridad de la información del usuario.
