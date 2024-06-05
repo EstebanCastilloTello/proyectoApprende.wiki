@@ -1,4 +1,6 @@
-# Introducción
+# Bienvenido a la Wiki del Proyecto "proyectoApprende"
+
+## Introducción
 Esta wiki tiene como objetivo proporcionar una guía completa y detallada sobre el proyecto "proyectoApprende". Aquí encontrarás toda la información necesaria para comprender y utilizar el proyecto de manera efectiva.
 
 ### ¿Qué es "proyectoApprende"?
