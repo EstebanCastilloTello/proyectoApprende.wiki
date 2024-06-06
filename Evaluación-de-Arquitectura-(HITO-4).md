@@ -66,4 +66,14 @@ Estos user stories resaltan la necesidad de una arquitectura que facilite la mod
 ## Trade-offs:
 Realizar estas implementaciones nos requerirá más tiempo para la realización de las mismas debido a que se complejizaría el proyecto, en especial por el apartado de rendimiento donde se requiere una reestructuración total del proyecto haciendo uso de distintos lenguajes de los que usamos (Javascript y Python) y el análisis y diseño de la arquitectura que se pueda adecuar a las necesidades de los stakeholders. Respecto al apartado de seguridad, su implementación nos generaría un impacto, aunque no tan notable, en el rendimiento si llevamos a cabo solo lo que sugerimos en el punto anterior, pero si el concern de seguridad se vuelve una prioridad para los stakeholders, el impacto sí sería más notable al tener que realizar protecciones en muchos más campos que solo el login y base de datos.
 
+# Evaluación de la Arquitectura
+
+La evaluación de la arquitectura reveló que la plataforma actualmente se basa en una arquitectura contenedorizada utilizando Docker para desplegar las APIs. Además, el front-end se compone de código HTML junto con CSS y Tailwind CSS para el diseño y estilo. Para la lógica del lado del cliente, se emplea JavaScript, mientras que MySQL se utiliza como sistema de gestión de bases de datos para almacenar y manejar las consultas.
+
+Aunque la plataforma cumple con un rendimiento correcto y aceptable en términos de funcionalidades y tiempos de respuesta, en términos de seguridad no estamos del todo seguros respecto a su validez. Hicimos todas las correcciones necesarias después de las pruebas. Para arreglar las fallas, nos metimos directamente en el código y, en su mayoría, bastó con cambiar una línea para resolver los problemas. Pero con el ID 2, tuvimos que hacer cambios más profundos.
+
+
+# Iteración de HUs
+Tuvimos que ajustar tanto el diseño como el funcionamiento para hacer algunos campos obligatorios y asegurarnos de que se notara. También pusimos límites en algunos valores para evitar errores. Con estas mejoras, buscamos que la plataforma sea más fácil de usar y que los datos estén más protegidos. La mayoría de errores fueron malos códigos de error a la hora de crearlos por primera vez. Gracias al testing, pudimos saber cuáles eran los errores correctos que debiesen haber ido en un principio.
+
 
