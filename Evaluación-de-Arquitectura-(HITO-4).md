@@ -68,9 +68,9 @@ Realizar estas implementaciones nos requerirá más tiempo para la realización 
 
 # Evaluación de la Arquitectura
 
-La evaluación de la arquitectura reveló que la plataforma actualmente se basa en una arquitectura contenedorizada utilizando Docker para desplegar las APIs. Además, el front-end se compone de código HTML junto con CSS y Tailwind CSS para el diseño y estilo. Para la lógica del lado del cliente, se emplea JavaScript, mientras que MySQL se utiliza como sistema de gestión de bases de datos para almacenar y manejar las consultas.
+La evaluación de la arquitectura reveló que la plataforma actualmente se basa en una arquitectura basada en contenedores utilizando Docker para levantar las APIs. Además, el front-end se compone de código HTML, con CSS y Tailwind CSS para el diseño y estilo. Para la lógica del lado del cliente, se emplea JavaScript, mientras que MySQL se utiliza como sistema de gestor de bases de datos para almacenar y manejar las consultas.
 
-Aunque la plataforma cumple con un rendimiento correcto y aceptable en términos de funcionalidades y tiempos de respuesta, en términos de seguridad no estamos del todo seguros respecto a su validez. Hicimos todas las correcciones necesarias después de las pruebas. Para arreglar las fallas, nos metimos directamente en el código y, en su mayoría, bastó con cambiar una línea para resolver los problemas. Pero con el ID 2, tuvimos que hacer cambios más profundos.
+Aunque la plataforma cumple con un rendimiento correcto y aceptable en términos de funcionalidades y tiempos de respuesta, en términos de seguridad no estamos del todo seguros respecto a su validez. Hicimos todas las correcciones necesarias después de las pruebas. Para arreglar las fallas, nos metimos directamente en el código y, en su mayoría, bastó con cambiar una línea para resolver los problemas. Pero con el ID 2, tuvimos que hacer cambios más profundos. Donde tuvimos que agregar condiciones que debían ser checkeadas (rango de precio, tiempo máximo) antes de ingresar un nuevo formulario.
 
 
 # Iteración de HUs
