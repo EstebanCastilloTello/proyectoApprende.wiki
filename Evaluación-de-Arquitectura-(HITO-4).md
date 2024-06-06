@@ -51,3 +51,17 @@ La seguridad es una preocupación primordial, especialmente en aplicaciones que 
    - **Criterios de aceptación:** Miembro de Apprende puede leer la información de los formularios enviados por talleristas. Miembro de Apprende puede modificar la información de los formularios y este cambio se realizará en la base de datos.
 
 Estos user stories resaltan la necesidad de una arquitectura que facilite la modificabilidad, permita un rendimiento óptimo al manejar múltiples formularios y garantice la seguridad de la información del usuario.
+
+## Nuestro diseño vs los corcerns:
+
+**Modificabilidad**:
+    Nuestro proyecto está estructurado de forma modular, teniendo que instanciar distintos códigos para cada parte del proyecto: El buscador, la interfaz con el usuario, creación de formularios. Lo cual nos permite poder hacer iteraciones en ellos si se llega a necesitar algún nuevo aspecto o llegar a modificar alguno, así que este apartado nuestra arquitectura lo cumple.
+
+**Rendimiento**:
+    No hemos realizado los distintos módulos tomando en cuenta cuál sería la mejor herramienta para poder realizar lo que se pide en el caso, tanto porque no se ha requerido como por que en este caso no tenemos una forma de poder testear el rendimiento de forma que se enfrente a un caso real. Sin embargo, es posible realizar una refactorización del proyecto y cambio de tecnologías que se sepa de antemano que son las más adecuadas para la realización del producto que estamos realizando. Además de una reestructuración para poder manejar una mejor posible escalabilidad.
+
+**Seguridad**:
+    No hemos implementado ningún tipo de seguridad, en teoría cualquier usuario o consumidor de la api relacionada a los formularios puede ver, editar y crear formularios. Se tendría que realizar una verificación, mediante un login tanto para el uso final (mediante una interfaz) como para un uso que consistas en consumir la api, para así poder delimitar las capacidades que poseen los distintos usuarios que se requieran. Además de generar más capas de seguridad en la base de datos encriptando la información delicada de los usuarios para protegerla de forma adecuada.
+
+## Trade-offs:
+    Realizar estas implementaciones nos requerirá más tiempo para la realización de las mismas debido a que se complejizaría el proyecto, en especial por el apartado de rendimiento donde se requiere una reestructuración total del proyecto haciendo uso de distintos lenguajes de los que usamos (Javascript y python) y el análisis y diseño de la arquitectura que se pueda adecuar a las necesidades de los stakeholders. Respecto al apartado de Seguridad su implementación nos generaría un impacto, aunque no tan notable, en el rendimiento sí llevamos a cabo solo lo que sugerimos en el punto anterior, pero si el corcern de Seguridad se vuelve una prioridad para los stakeholders el impacto sí sería más notable al tener que realizar protecciones es muchos más campos que solo el login y base de datos.
