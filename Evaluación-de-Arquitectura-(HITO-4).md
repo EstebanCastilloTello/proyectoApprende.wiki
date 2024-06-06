@@ -1,6 +1,6 @@
 # Evaluación de Arquitectura
 
-Para realizar la evaluación de la arquitectura de nuestra solución utilizando el Método de Análisis de Trade-offs de Arquitectura (ATAM), primero identificamos tres concerns importantes del cliente que impactan atributos de calidad y decisiones de arquitectura de tu solución. Luego, explicaremos cómo estos concerns impactan dichas decisiones.
+Para realizar la evaluación de la arquitectura de nuestra solución utilizando el Método de Análisis de Trade-offs de Arquitectura (ATAM), primero identificamos tres concerns importantes del cliente que impactan atributos de calidad y decisiones de arquitectura de la solución. Luego, explicaremos cómo estos concerns impactan dichas decisiones.
 
 ## Concerns Importantes y su Impacto
 
