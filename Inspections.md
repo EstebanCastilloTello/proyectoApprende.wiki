@@ -84,3 +84,32 @@
 **Correcciones que pueden ser ignoradas:**
 - Ninguna de las recomendaciones parece completamente innecesaria, todas tienen justificación y son rápidas de implementar.
 
+## Documentación de Resultados de Inspección
+
+### Issue 1: Insertar una Declaración <!DOCTYPE>
+**Archivo:** `hito-2-hu-4/API_FORM/public/home.html`
+
+#### Descripción:
+Se recomienda insertar una declaración `<!DOCTYPE>` antes de la etiqueta `<html>`. La declaración `<!DOCTYPE>` le dice al navegador web qué versión (X)HTML se está utilizando en la página y, por lo tanto, cómo interpretar los distintos elementos. Los validadores también confían en él para saber qué reglas hacer cumplir. Siempre debe preceder a la etiqueta `<html>`.
+
+#### Severidad:
+**Importante** (5 minutos de esfuerzo)
+
+#### Screenshot:
+![image](https://github.com/EstebanCastilloTello/proyectoApprende/assets/72235037/4b1cfc3d-ec8f-4abf-942b-7bc11387547c)
+
+---
+
+### Issue 2: Agregar Llaves Alrededor de Declaraciones Anidadas
+**Archivo:** `hito-2-hu-4/.../node_modules/flatted/php/flatted.php`
+
+#### Descripción:
+Se recomienda agregar llaves alrededor de las declaraciones anidadas. Las llaves aumentan la claridad del código y evitan errores potenciales que pueden surgir por la falta de llaves en estructuras condicionales complejas. Es una práctica importante para mantener la legibilidad y la mantenibilidad del código.
+
+#### Severidad:
+**Crítico** (2 minutos de esfuerzo)
+
+#### Screenshot:
+
+![image](https://github.com/EstebanCastilloTello/proyectoApprende/assets/72235037/f0583a0f-e384-4147-9846-bfa5b09735e1)
+
